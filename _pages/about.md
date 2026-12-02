@@ -42,7 +42,7 @@ My research focuses on natural language processing and machine learning. My rese
 - **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (NeurIPS 2023) — Co-author
 - **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023) — Co-author
 
-See the [Publications](/publications/) page for more details.
+See the [Publications]({{ site.baseurl }}/publications/) page for more details.
 
 ## Skills
 
